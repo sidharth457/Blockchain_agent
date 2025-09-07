@@ -1,0 +1,98 @@
+{
+  "block": {
+    "block_number": 23292829,
+    "timestamp": "2025-09-04T22:48:47Z",
+    "miner": "0x396343362be2A4dA1cE0C1C210945346fb82Aa49",
+    "transactions": 177,
+    "summary": "Block 23292829 (timestamp: 2025-09-04T22:48:47Z) contained 177 transactions.\nMiner: 0x396343362be2A4dA1cE0C1C210945346fb82Aa49\nTop 5 transfers by value (in ETH):\n1. 730.0 ETH from 0x317BcFCC8d645e365A796eb505b57c060aC2132B to 0x00000000219ab540356cBB839Cbe05303d7705Fa\n2. 730.0 ETH from 0x317BcFCC8d645e365A796eb505b57c060aC2132B to 0x00000000219ab540356cBB839Cbe05303d7705Fa\n3. 730.0 ETH from 0x317BcFCC8d645e365A796eb505b57c060aC2132B to 0x00000000219ab540356cBB839Cbe05303d7705Fa\n4. 4.0 ETH from 0x835033BD90b943FA0d0f8e5382d9DC568D3fbd96 to 0x9eB193b06597Abd5cc572828DC436baD778d7B86\n5. 0.745 ETH from 0x98Ecb356E58c1c89D557AC46C152C9D8920692B0 to 0x3328F7f4A1D1C57c35df56bBf0c9dCAFCA309C49",
+    "top_transfers": [
+      {
+        "from": "0x317BcFCC8d645e365A796eb505b57c060aC2132B",
+        "to": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
+        "value_eth": 730.0
+      },
+      {
+        "from": "0x317BcFCC8d645e365A796eb505b57c060aC2132B",
+        "to": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
+        "value_eth": 730.0
+      },
+      {
+        "from": "0x317BcFCC8d645e365A796eb505b57c060aC2132B",
+        "to": "0x00000000219ab540356cBB839Cbe05303d7705Fa",
+        "value_eth": 730.0
+      },
+      {
+        "from": "0x835033BD90b943FA0d0f8e5382d9DC568D3fbd96",
+        "to": "0x9eB193b06597Abd5cc572828DC436baD778d7B86",
+        "value_eth": 4.0
+      },
+      {
+        "from": "0x98Ecb356E58c1c89D557AC46C152C9D8920692B0",
+        "to": "0x3328F7f4A1D1C57c35df56bBf0c9dCAFCA309C49",
+        "value_eth": 0.745
+      }
+    ]
+  },
+  "transactions": [
+    {
+      "tx_hash": "0x9227a99e0660228d9cb06ae3ab31c30a667a8427c4d97dc448b4b88f876745d1",
+      "from": "0xDaE904470734e4C3c0B6FF11583AC31b2eEba948",
+      "to": "0xf8ebf4849F1Fa4FaF0DFF2106A173D3A6CB2eB3A",
+      "value_eth": null
+    },
+    {
+      "tx_hash": "0x962351fcad71a5c7a2692efac50e9559a0ca8a90b86730d8338d44856f0bb5b6",
+      "from": "0x0E0a918A4938F716Eff4B443C353f254d338545f",
+      "to": "0xf8ebf4849F1Fa4FaF0DFF2106A173D3A6CB2eB3A",
+      "value_eth": null
+    },
+    {
+      "tx_hash": "0xb5881460cdfe373264d7983497f558179f83442d0c3f23116b806189a28ebb80",
+      "from": "0x8238Ccd6832B5A81c9d36058035FF1bE9Ae9797F",
+      "to": "0xf8ebf4849F1Fa4FaF0DFF2106A173D3A6CB2eB3A",
+      "value_eth": null
+    },
+    {
+      "tx_hash": "0x7924a5f2e060ffbc6a92676d6dfa2447fb0d9665ec48651b23af063f798371c8",
+      "from": "0x531b916795DD04A916b93B7926Eb52A9057754f7",
+      "to": "0xf8ebf4849F1Fa4FaF0DFF2106A173D3A6CB2eB3A",
+      "value_eth": null
+    },
+    {
+      "tx_hash": "0x7a905e4ae1b1f12887e817fbb151e51e5ae6c829fe11b387559c063945facc45",
+      "from": "0x3Cbb51bD0d71a160a8b7A8568765E85C261118De",
+      "to": "0xf8ebf4849F1Fa4FaF0DFF2106A173D3A6CB2eB3A",
+      "value_eth": null
+    },
+    {
+      "tx_hash": "0x61c23aceb3e39c2f1d678dc95a4b6324a74761a45c1a2c677a581e97a3687fd6",
+      "from": "0x1e9D912d019329E4f8022a7A28A98AAd3F5F934E",
+      "to": "0xf8ebf4849F1Fa4FaF0DFF2106A173D3A6CB2eB3A",
+      "value_eth": null
+    },
+    {
+      "tx_hash": "0x08730aaf79199398007d7c085122dfd837491091875af5f1d6b6526e9aa065b8",
+      "from": "0x62D63eFDFdc7804666725f4Cc8Cb45C1A41A0809",
+      "to": "0xf8ebf4849F1Fa4FaF0DFF2106A173D3A6CB2eB3A",
+      "value_eth": null
+    },
+    {
+      "tx_hash": "0x06ede82c0be2e05ec88946b6e453093643b51c9f2165af0bc2099c787dc7ce25",
+      "from": "0x4A4aaA0155237881FBD5C34BfaE16e985A7B068D",
+      "to": "0xdA5e1988097297dCdc1f90D4dFE7909e847CBeF6",
+      "value_eth": null
+    },
+    {
+      "tx_hash": "0x224f034490e55942e598e5fa89f44ac6a86e85becec01c5cf8b5bb7b58013202",
+      "from": "0xe93685f3bBA03016F02bD1828BaDD6195988D950",
+      "to": "0xc02Ab410f0734EFa3F14628780e6e695156024C2",
+      "value_eth": null
+    },
+    {
+      "tx_hash": "0x939ab61de6ca7f758950958ea4c855bdb3fe8909d6de8f660a12c851a201eadd",
+      "from": "0xe93685f3bBA03016F02bD1828BaDD6195988D950",
+      "to": "0x173272739Bd7Aa6e4e214714048a9fE699453059",
+      "value_eth": null
+    }
+  ]
+}
